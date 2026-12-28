@@ -61,6 +61,10 @@ Open Taskbar Dock for Windows sostituisce la barra delle applicazioni di Windows
 - Colori, trasparenza e dimensioni regolabili dal Pannello di controllo.
 - Interfaccia in italiano e inglese.
 
+### Conteggio anonimo dei computer
+Una volta al giorno il programma scarica un file di pochi byte da GitHub: serve solo a contare quanti computer lo usano. Non manda nomi, codici o contenuti. Come per ogni scaricamento, GitHub vede l'indirizzo Internet; noi vediamo solo il totale.
+Si spegne quando vuoi: Pannello di Controllo → Comportamento → «Conteggio anonimo dei computer».
+
 ### Licenza
 Gratuita per uso personale. Puoi condividere l'installatore originale, gratis e senza modificarlo, indicando questa pagina ufficiale: https://github.com/Tures55/open-taskbar-dock-windows
 
@@ -79,6 +83,10 @@ Open Taskbar Dock for Windows replaces the Windows taskbar with a modern, easy-t
 - **Full volume panel**: speakers, microphone, per-app mixer, ASIO drivers.
 - Colors, transparency and size adjustable from the Control Panel.
 - Italian and English interface.
+
+### Anonymous computer count
+Once a day the program downloads a tiny file from GitHub, only to count how many computers use it. It sends no names, identifiers or content. As with any download, GitHub sees the Internet address; we only see the total.
+You can turn it off at any time: Control Panel → Behavior → "Anonymous computer count".
 
 ### License
 Free for personal use. You may share the original installer, free of charge and unmodified, linking to this official page: https://github.com/Tures55/open-taskbar-dock-windows
